@@ -1,11 +1,11 @@
 {
   "tool_id": "gasmeetstation-twa-tool",
-  "version": "5.1.5",
-  "build": 6,
-  "published_at": "2026-12-21T09:09:28Z",
-  "notes": "Add 1-click self-elevating MEGA installer (Install_Gasmeetstation_Tool.bat) with auto-path & pinned Python",
-  "filename": "gms_app_b0006_v5.1.5_20261221_090928.gmsapp",
+  "version": "5.1.6",
+  "build": 7,
+  "published_at": "2026-12-21T09:51:14Z",
+  "notes": "Installer: auto-install Python first (winget, then python.org fallback), admin only on Calcmet PCs, server health check",
+  "filename": "gms_app_b0007_v5.1.6_20261221_095114.gmsapp",
   "file_count": 34,
-  "size_bytes": 183489,
-  "sha256": "d7ee7add77b5f1c0df4b2f785edaeac5247077b2b74e66dfa3d935c3dc7b1da3"
+  "size_bytes": 186674,
+  "sha256": "eb631404d46842f208d949d86c7bf7c6b62024926c58aba6661539358aeed2b5"
 }
