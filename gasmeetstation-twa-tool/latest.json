@@ -1,11 +1,11 @@
 {
   "tool_id": "gasmeetstation-twa-tool",
-  "version": "5.1.6",
-  "build": 7,
-  "published_at": "2026-12-21T09:51:14Z",
-  "notes": "Installer: auto-install Python first (winget, then python.org fallback), admin only on Calcmet PCs, server health check",
-  "filename": "gms_app_b0007_v5.1.6_20261221_095114.gmsapp",
+  "version": "5.1.7",
+  "build": 8,
+  "published_at": "2026-12-21T09:53:05Z",
+  "notes": "Installer: disable console QuickEdit (click-freeze), fast ZIP extract, copy retry",
+  "filename": "gms_app_b0008_v5.1.7_20261221_095305.gmsapp",
   "file_count": 34,
-  "size_bytes": 186674,
-  "sha256": "eb631404d46842f208d949d86c7bf7c6b62024926c58aba6661539358aeed2b5"
+  "size_bytes": 187603,
+  "sha256": "4eb77efbd393bbfe47a5bc76a34f29bdd65d302681096e884eeac973496f4ecf"
 }
