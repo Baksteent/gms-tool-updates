@@ -1,11 +1,11 @@
 {
   "tool_id": "gasmeetstation-twa-tool",
-  "version": "5.1.3",
-  "build": 4,
-  "published_at": "2026-12-21T08:47:17Z",
-  "notes": "Prioritize C:\\Mega-Upload mappen\\Informatie on publisher PC",
-  "filename": "gms_app_b0004_v5.1.3_20261221_084717.gmsapp",
+  "version": "5.1.4",
+  "build": 5,
+  "published_at": "2026-12-21T08:56:20Z",
+  "notes": "Contain all V5 files cleanly inside Gasmeetstation TWA V5 folder",
+  "filename": "gms_app_b0005_v5.1.4_20261221_085620.gmsapp",
   "file_count": 33,
-  "size_bytes": 177755,
-  "sha256": "3319eb5a9b3888cda40dc887f1ca47177eac0c0c59218ef11d7517099b035466"
+  "size_bytes": 178251,
+  "sha256": "70536d2205add857ba0c4694abd5f29539f0464344c804373a38618fa6d429b6"
 }
