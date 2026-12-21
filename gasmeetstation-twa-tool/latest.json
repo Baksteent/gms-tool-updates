@@ -1,11 +1,11 @@
 {
   "tool_id": "gasmeetstation-twa-tool",
-  "version": "5.1.4",
-  "build": 5,
-  "published_at": "2026-12-21T08:56:20Z",
-  "notes": "Contain all V5 files cleanly inside Gasmeetstation TWA V5 folder",
-  "filename": "gms_app_b0005_v5.1.4_20261221_085620.gmsapp",
-  "file_count": 33,
-  "size_bytes": 178251,
-  "sha256": "70536d2205add857ba0c4694abd5f29539f0464344c804373a38618fa6d429b6"
+  "version": "5.1.5",
+  "build": 6,
+  "published_at": "2026-12-21T09:09:28Z",
+  "notes": "Add 1-click self-elevating MEGA installer (Install_Gasmeetstation_Tool.bat) with auto-path & pinned Python",
+  "filename": "gms_app_b0006_v5.1.5_20261221_090928.gmsapp",
+  "file_count": 34,
+  "size_bytes": 183489,
+  "sha256": "d7ee7add77b5f1c0df4b2f785edaeac5247077b2b74e66dfa3d935c3dc7b1da3"
 }
