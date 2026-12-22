@@ -1,11 +1,11 @@
 {
   "tool_id": "gasmeetstation-twa-tool",
-  "version": "5.1.10",
-  "build": 11,
-  "published_at": "2026-12-22T17:23:34Z",
-  "notes": "Build 11: Executive Management Summary & per-analyzer monthly wall-calendar background report, Admin 1-click Background Report (.xlsx) download, Meetstraat 1 & 2 friendly naming",
-  "filename": "gms_app_b0011_v5.1.10_20261222_172334.gmsapp",
+  "version": "5.1.11",
+  "build": 12,
+  "published_at": "2026-12-22T17:26:22Z",
+  "notes": "High-contrast Red/Amber/Green top verdict banner, neutral borders, and auto-updater",
+  "filename": "gms_app_b0012_v5.1.11_20261222_172622.gmsapp",
   "file_count": 41,
-  "size_bytes": 248007,
-  "sha256": "649baad37e15423e644c54d0c70125a2a30c82de82efe78f958f2b47f8aec380"
+  "size_bytes": 247863,
+  "sha256": "ab947e93fd58915779444031203fac79548b28d9c7f0308f6594351d5d59ecf2"
 }
