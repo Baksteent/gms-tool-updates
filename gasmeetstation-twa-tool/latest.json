@@ -1,11 +1,11 @@
 {
   "tool_id": "gasmeetstation-twa-tool",
-  "version": "5.1.9",
-  "build": 10,
-  "published_at": "2026-12-22T16:14:33Z",
-  "notes": "Build 10: Full-year 2026-01-01+ telemetry & background history (5000 cap), desktop.ini filter, Dutch ISO week/holiday calendar (kalender-365.nl)",
-  "filename": "gms_app_b0010_v5.1.9_20261222_161433.gmsapp",
+  "version": "5.1.10",
+  "build": 11,
+  "published_at": "2026-12-22T17:23:34Z",
+  "notes": "Build 11: Executive Management Summary & per-analyzer monthly wall-calendar background report, Admin 1-click Background Report (.xlsx) download, Meetstraat 1 & 2 friendly naming",
+  "filename": "gms_app_b0011_v5.1.10_20261222_172334.gmsapp",
   "file_count": 41,
-  "size_bytes": 231330,
-  "sha256": "fe292eaa35bca6dc5ea6affa7af1ddb8d61796babf67dc48f85580df7d67177a"
+  "size_bytes": 248007,
+  "sha256": "649baad37e15423e644c54d0c70125a2a30c82de82efe78f958f2b47f8aec380"
 }
