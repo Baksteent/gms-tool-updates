@@ -1,11 +1,11 @@
 {
   "tool_id": "gasmeetstation-twa-tool",
-  "version": "5.1.8",
-  "build": 9,
-  "published_at": "2026-12-22T15:47:15Z",
-  "notes": "Build 9: Fleet telemetry + background/flush interval monitor (PH3 >5ppm EOD, sticky/solvent/VOC >100ppm, >=2000ppm), Doc mailbox auto-sync, batch dedupe, formatted Excel export",
-  "filename": "gms_app_b0009_v5.1.8_20261222_154715.gmsapp",
-  "file_count": 40,
-  "size_bytes": 222536,
-  "sha256": "d7efb35febf7e8426a4614cce3ad093b4233a2f91054ce25dc03cf552ee9f337"
+  "version": "5.1.9",
+  "build": 10,
+  "published_at": "2026-12-22T16:14:33Z",
+  "notes": "Build 10: Full-year 2026-01-01+ telemetry & background history (5000 cap), desktop.ini filter, Dutch ISO week/holiday calendar (kalender-365.nl)",
+  "filename": "gms_app_b0010_v5.1.9_20261222_161433.gmsapp",
+  "file_count": 41,
+  "size_bytes": 231330,
+  "sha256": "fe292eaa35bca6dc5ea6affa7af1ddb8d61796babf67dc48f85580df7d67177a"
 }
