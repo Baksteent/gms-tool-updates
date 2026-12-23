@@ -1,11 +1,11 @@
 {
   "tool_id": "gasmeetstation-twa-tool",
-  "version": "5.1.11",
-  "build": 12,
-  "published_at": "2026-12-22T17:26:22Z",
-  "notes": "High-contrast Red/Amber/Green top verdict banner, neutral borders, and auto-updater",
-  "filename": "gms_app_b0012_v5.1.11_20261222_172622.gmsapp",
-  "file_count": 41,
-  "size_bytes": 247863,
-  "sha256": "ab947e93fd58915779444031203fac79548b28d9c7f0308f6594351d5d59ecf2"
+  "version": "5.1.12",
+  "build": 13,
+  "published_at": "2026-12-23T16:38:44Z",
+  "notes": "Build 13: Centralized encrypted MEGA Curiosities & Audit Data sync (2-way reviews/notes/deletes across Jeffrey, Meetstraat 1 & Meetstraat 2) + fast MAPI GetTable Doc extractor",
+  "filename": "gms_app_b0013_v5.1.12_20261223_163844.gmsapp",
+  "file_count": 42,
+  "size_bytes": 261490,
+  "sha256": "3f015785c3be21fb4a3dd85078f088ccbe95c5fa604a3c53c6338b3a0674cb93"
 }
